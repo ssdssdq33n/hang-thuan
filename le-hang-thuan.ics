@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tuan Anh va Thu Hien//Le Hang Thuan//VI
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hang-thuan-20270103-tuan-anh-thu-hien
+DTSTAMP:20261126T000000Z
+DTSTART:20270103T010000Z
+SUMMARY:Lễ Hằng Thuận của Tuấn Anh và Thu Hiền
+LOCATION:Chùa Kẻ Sặt\, xã Kẻ Sặt\, Hải Phòng
+DESCRIPTION:Buổi lễ bắt đầu lúc 08:00 sáng theo giờ Việt Nam.
+END:VEVENT
+END:VCALENDAR
